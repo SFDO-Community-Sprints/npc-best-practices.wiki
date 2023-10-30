@@ -6,26 +6,26 @@ Performed Framing of the problem, issues, and challenges.
 Scoped based on the Framing. 
 Defined the audience. 
 Prioritized parts of NPC within buckets. 
-First Steps: 
-Householding and relationships (JJ can demo on day 2)
-BP’s and recipes for Actionable Relationship Center ([ARC](https://help.salesforce.com/s/articleView?id=sf.fsc_admin_arc_overview.htm&type=5))
-Use cases and BP’s around relationship data model
-How to manage households
-Terminology mapping NPSP -> NPC
-Person accounts
-How to use lookups
-Rollups to household: DPE (Data Processing Engine)
-Note: addresses are on the roadmap and will not be included in our scope
-Fundraising
-NPSP vs NPC decision guide
-Overview of capabilities (JJ can demo on day 2)
-BP’s and recipes for Actionable Segmentation
-BP’s and recipes for Actionable Relationship Center
-Action Plans
-BRE
-DPE
-Source codes, campaign management and hierarchy
-Reports
+### First Steps: 
+* Householding and relationships (JJ can demo on day 2)
+* BP’s and recipes for Actionable Relationship Center ([ARC](https://help.salesforce.com/s/articleView?id=sf.fsc_admin_arc_overview.htm&type=5))
+* Use cases and BP’s around relationship data model
+* How to manage households
+* Terminology mapping NPSP -> NPC
+* Person accounts
+* How to use lookups
+* Rollups to household: DPE (Data Processing Engine)
+* Note: addresses are on the roadmap and will not be included in our scope
+* Fundraising
+* NPSP vs NPC decision guide
+* Overview of capabilities (JJ can demo on day 2)
+* BP’s and recipes for Actionable Segmentation
+* BP’s and recipes for Actionable Relationship Center
+* Action Plans
+* BRE
+* DPE
+* Source codes, campaign management and hierarchy
+* Reports
 
 ## Contributors
 
@@ -54,12 +54,11 @@ Dodi Friedenberg     | Contributor   |                                          
 
 ## Future Contributions 
 (AKA what were you unable to finish at the Sprint)
-Replace with the goals your team would like to continue working on next time.
-Continue first steps 
-JJ's Demo
-Deciding what our First Step, first group prioritization will produce and break into working groups.
-Decide on Monthly Cadence
-Team Roles
+* Continue first steps 
+* JJ's Demo
+* Deciding what our First Step, first group prioritization will produce and break into working groups.
+* Decide on Monthly Cadence
+* Team Roles
 
 
 # Sprint (31 October 2023): 
