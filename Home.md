@@ -16,6 +16,7 @@ Prioritized parts of NPC within buckets.
 * How to use lookups
 * Rollups to household: DPE (Data Processing Engine)
 * Note: addresses are on the roadmap and will not be included in our scope
+
 **Fundraising**
 * NPSP vs NPC decision guide
 * Overview of capabilities (JJ can demo on day 2)
