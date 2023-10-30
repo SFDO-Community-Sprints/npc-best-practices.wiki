@@ -1,9 +1,5 @@
 Welcome to the npc-best-practices wiki!
 
-1. Cut the below from the readme and paste into a new Wiki page. Delete these instructions.
-2. Update that wiki page with details from the Sprint. 
-3. Copy that format for the next Sprint.
-
 # Sprint (30 October 2023): 
 ## Project Team & Accomplishments
 Performed Framing of the problem, issues, and challenges. 
@@ -24,15 +20,51 @@ Karen Fitton         | Contributor   |                                          
 Cody Switzer         | Contributor   |                                                    | NPC Best Practices
 Jake Roesler         | Contributor   |                                                    | NPC Best Practices
 Tracy Braun          | Contributor   |                                                    | NPC Best Practices
-Tara Cobb.           | Contributor   |                                                    | NPC Best Practices
-Tara Cobb.           | Contributor   |                                                    | NPC Best Practices
-Tara Cobb.           | Contributor   |                                                    | NPC Best Practices
-Tara Cobb.           | Contributor   |                                                    | NPC Best Practices
-Tara Cobb.           | Contributor   |                                                    | NPC Best Practices
-Tara Cobb.           | Contributor   |                                                    | NPC Best Practices
+Trent Whalon         | Contributor   |                                                    | NPC Best Practices
+Julie Russell        | Contributor   |                                                    | NPC Best Practices
+Carolina Avsar       | Contributor   |                                                    | NPC Best Practices
+Jamie Van Nostrand   | Contributor   |                                                    | NPC Best Practices
+Karim Gabriel        | Contributor   |                                                    | NPC Best Practices
+Kelly Dwyer          | Contributor   |                                                    | NPC Best Practices
+Kevin Swiggum        | Contributor   |                                                    | NPC Best Practices
+Tiffany Spencer      | Contributor   |                                                    | NPC Best Practices
+Brad Struss          | Contributor   |                                                    | NPC Best Practices
+Dodi Friedenberg     | Contributor   |                                                    | NPC Best Practices
 
 ## Future Contributions 
 (AKA what were you unable to finish at the Sprint)
 Replace with the goals your team would like to continue working on next time.
 
-***
+
+# Sprint (31 October 2023): 
+## Project Team & Accomplishments
+*** What did you do? ***
+
+## Contributors
+
+Full Name            | Team Role     | Github Username                                    | Working Group? 
+------------         | ------------- | -------------                                      |-------------   
+Dar Veverka          | Group Leader  | [fakeusername](https://github.com/fakeusername)    | 
+Vanessa Ruiz         | Contributor   |                                                    | NPC Best Practices
+Tara Cobb            | Contributor   |                                                    | NPC Best Practices
+Kathy Dunn           | Contributor   |                                                    | NPC Best Practices
+Hayley Tuller        | Contributor   |                                                    | NPC Best Practices
+Junette Tan.         | Contributor   |                                                    | NPC Best Practices
+Karen Fitton         | Contributor   |                                                    | NPC Best Practices
+Cody Switzer         | Contributor   |                                                    | NPC Best Practices
+Jake Roesler         | Contributor   |                                                    | NPC Best Practices
+Tracy Braun          | Contributor   |                                                    | NPC Best Practices
+Trent Whalon         | Contributor   |                                                    | NPC Best Practices
+Julie Russell        | Contributor   |                                                    | NPC Best Practices
+Carolina Avsar       | Contributor   |                                                    | NPC Best Practices
+Jamie Van Nostrand   | Contributor   |                                                    | NPC Best Practices
+Karim Gabriel        | Contributor   |                                                    | NPC Best Practices
+Kelly Dwyer          | Contributor   |                                                    | NPC Best Practices
+Kevin Swiggum        | Contributor   |                                                    | NPC Best Practices
+Tiffany Spencer      | Contributor   |                                                    | NPC Best Practices
+Brad Struss          | Contributor   |                                                    | NPC Best Practices
+Dodi Friedenberg     | Contributor   |                                                    | NPC Best Practices
+
+## Future Contributions 
+(AKA what were you unable to finish at the Sprint)
+Replace with the goals your team would like to continue working on next time.
