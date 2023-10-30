@@ -32,7 +32,7 @@ Prioritized parts of NPC within buckets.
 
 Full Name            | Team Role     | Github Username                                    | Working Group? 
 ------------         | ------------- | -------------                                      |-------------   
-Dar Veverka          | Group Leader  | [fakeusername](https://github.com/fakeusername)    | NPC Best Practices
+Dar Veverka          | Group Leader  | [Dar Veverka](https://github.com/kdveverka)        | NPC Best Practices
 Vanessa Ruiz         | Contributor   |                                                    | NPC Best Practices
 Tara Cobb            | Contributor   |                                                    | NPC Best Practices
 Kathy Dunn           | Contributor   |                                                    | NPC Best Practices
@@ -71,7 +71,7 @@ J.J. Miller          | Contributor   |                                          
 
 Full Name            | Team Role     | Github Username                                    | Working Group? 
 ------------         | ------------- | -------------                                      |-------------   
-Dar Veverka          | Group Leader  | [fakeusername](https://github.com/fakeusername)    | NPC Best Practices
+Dar Veverka          | Group Leader  | [Dar Veverka](https://github.com/kdveverka)        | NPC Best Practices
 Vanessa Ruiz         | Contributor   |                                                    | NPC Best Practices
 Tara Cobb            | Contributor   |                                                    | NPC Best Practices
 Kathy Dunn           | Contributor   |                                                    | NPC Best Practices
