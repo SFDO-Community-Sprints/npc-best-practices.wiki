@@ -15,9 +15,15 @@ Defined the audience.
 Full Name            | Team Role     | Github Username                                    | Working Group? 
 ------------         | ------------- | -------------                                      |-------------   
 Dar Veverka          | Group Leader  | [fakeusername](https://github.com/fakeusername)    | 
-Tara Cobb.           | Contributor   |                                                    | NPC Best Practices
-Tara Cobb.           | Contributor   |                                                    | NPC Best Practices
-Tara Cobb.           | Contributor   |                                                    | NPC Best Practices
+Vanessa Ruiz         | Contributor   |                                                    | NPC Best Practices
+Tara Cobb            | Contributor   |                                                    | NPC Best Practices
+Kathy Dunn           | Contributor   |                                                    | NPC Best Practices
+Hayley Tuller        | Contributor   |                                                    | NPC Best Practices
+Junette Tan.         | Contributor   |                                                    | NPC Best Practices
+Karen Fitton         | Contributor   |                                                    | NPC Best Practices
+Cody Switzer         | Contributor   |                                                    | NPC Best Practices
+Jake Roesler         | Contributor   |                                                    | NPC Best Practices
+Tracy Braun          | Contributor   |                                                    | NPC Best Practices
 Tara Cobb.           | Contributor   |                                                    | NPC Best Practices
 Tara Cobb.           | Contributor   |                                                    | NPC Best Practices
 Tara Cobb.           | Contributor   |                                                    | NPC Best Practices
