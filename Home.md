@@ -7,7 +7,7 @@ Scoped based on the Framing.
 Defined the audience. 
 Prioritized parts of NPC within buckets. 
 ### First Steps: 
-* Householding and relationships (JJ can demo on day 2)
+**Householding and relationships (JJ can demo on day 2)**
 * BP’s and recipes for Actionable Relationship Center ([ARC](https://help.salesforce.com/s/articleView?id=sf.fsc_admin_arc_overview.htm&type=5))
 * Use cases and BP’s around relationship data model
 * How to manage households
@@ -16,7 +16,7 @@ Prioritized parts of NPC within buckets.
 * How to use lookups
 * Rollups to household: DPE (Data Processing Engine)
 * Note: addresses are on the roadmap and will not be included in our scope
-* Fundraising
+**Fundraising**
 * NPSP vs NPC decision guide
 * Overview of capabilities (JJ can demo on day 2)
 * BP’s and recipes for Actionable Segmentation
