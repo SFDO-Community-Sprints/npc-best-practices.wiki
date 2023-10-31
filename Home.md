@@ -65,7 +65,9 @@ J.J. Miller          | Contributor   |                                          
 
 # Sprint (31 October 2023): 
 ## Project Team & Accomplishments
-*** What did you do? ***
+* Householding and Relationship Demo by J.J. Miller.
+* Fleshed out use cases for relationship model in NPC.
+*  
 
 ## Contributors
 
