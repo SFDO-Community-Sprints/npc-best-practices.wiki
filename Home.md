@@ -32,11 +32,11 @@ Prioritized parts of NPC within buckets.
 
 Full Name            | Team Role     | Github Username                                    | Working Group? 
 ------------         | ------------- | -------------                                      |-------------   
-Dar Veverka          | Group Leader  | [Dar Veverka](https://github.com/kdveverka)        | NPC Best Practices
+Dar Veverka          | Group Leader  | [kdveverka](https://github.com/kdveverka)        | NPC Best Practices
 Vanessa Ruiz         | Contributor   |                                                    | NPC Best Practices
 Tara Cobb            | Contributor   |                                                    | NPC Best Practices
 Kathy Dunn           | Contributor   |                                                    | NPC Best Practices
-Hayley Tuller        | Contributor   | [HayleyTuller](https://github.com/hayleytuller)    | NPC Best Practices
+Hayley Tuller        | Contributor   | [hayleytuller](https://github.com/hayleytuller)    | NPC Best Practices
 Junette Tan          | Contributor   | [jtan-trac](https://github.com/jtan-trac)          | NPC Best Practices
 Karen Fitton         | Contributor   | [karenfitton](https://github.com/karenfitton)      | NPC Best Practices
 Cody Switzer         | Contributor   | [cswitzer-sfdc ](https://github.com/cswitzer-sfdc) | NPC Best Practices
@@ -74,11 +74,11 @@ J.J. Miller          | Contributor   |                                          
 
 Full Name            | Team Role     | Github Username                                    | Working Group? 
 ------------         | ------------- | -------------                                      |-------------   
-Dar Veverka          | Group Leader  | [Dar Veverka](https://github.com/kdveverka)        | NPC Best Practices
+Dar Veverka          | Group Leader  | [kdveverka](https://github.com/kdveverka)        | NPC Best Practices
 Vanessa Ruiz         | Contributor   |                                                    | NPC Best Practices
 Tara Cobb            | Contributor   |                                                    | NPC Best Practices
 Kathy Dunn           | Contributor   |                                                    | NPC Best Practices
-Hayley Tuller        | Contributor   | [HayleyTuller](https://github.com/hayleytuller)    | NPC Best Practices
+Hayley Tuller        | Contributor   | [hayleytuller](https://github.com/hayleytuller)    | NPC Best Practices
 Junette Tan          | Contributor   | [jtan-trac](https://github.com/jtan-trac)          | NPC Best Practices
 Karen Fitton         | Contributor   | [karenfitton](https://github.com/karenfitton)      | NPC Best Practices
 Cody Switzer         | Contributor   | [cswitzer-sfdc ](https://github.com/cswitzer-sfdc) | NPC Best Practices
