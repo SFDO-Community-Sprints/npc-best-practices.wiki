@@ -42,7 +42,7 @@ Karen Fitton         | Contributor   |                                          
 Cody Switzer         | Contributor   |                                                    | NPC Best Practices
 Jake Roesler         | Contributor   |                                                    | NPC Best Practices
 Tracy Braun          | Contributor   |                                                    | NPC Best Practices
-Trent Whalon         | Contributor   |                                                    | NPC Best Practices
+Trent Whalon         | Contributor   | [TrentWhalon](https://github.com/trentwhalon)      | NPC Best Practices
 Julie Russell        | Contributor   |                                                    | NPC Best Practices
 Carolina Avsar       | Contributor   |                                                    | NPC Best Practices
 Jamie Van Nostrand   | Contributor   |                                                    | NPC Best Practices
