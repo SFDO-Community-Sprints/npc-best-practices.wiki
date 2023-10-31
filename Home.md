@@ -66,7 +66,8 @@ J.J. Miller          | Contributor   |                                          
 # Sprint (31 October 2023): 
 ## Project Team & Accomplishments
 * Householding and Relationship Demo by J.J. Miller.
-* Fleshed out use cases for relationship model in NPC and built models in LucidChart with amplifying information in Google doc.
+* Described use cases for relationship models in NPC and built models in LucidChart with amplifying information in the [Google doc](https://docs.google.com/document/d/1cQtmklyXLIBiMvPNIfK_qkDqlPGyciKrVru2a8y8EXw/edit).
+* Fundraising Demo - Gift and Soft Credit - by J.J. Miller. 
 
 ## Contributors
 
