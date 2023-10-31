@@ -85,7 +85,7 @@ Karen Fitton         | Contributor   | [karenfitton](https://github.com/karenfit
 Cody Switzer         | Contributor   | [cswitzer-sfdc ](https://github.com/cswitzer-sfdc) | Household & Relationship
 Jake Roesler         | Contributor   |                                                    | 
 Tracy Braun          | Contributor   | [trasie](https://github.com/trasie)                | Fundraising
-Trent Whalon         | Contributor   | [trentwhalon](https://github.com/trentwhalon)      | 
+Trent Whalon         | Contributor   | [trentwhalon](https://github.com/trentwhalon)      | Github Scribe
 Julie Russell        | Contributor   |                                                    | Household & Relationship
 Carolina Avsar       | Contributor   |                                                    | Fundraising
 Jamie Van Nostrand   | Contributor   |                                                    | Fundraising
