@@ -96,4 +96,4 @@ J.J. Miller          | Contributor   |                                          
 
 ## Future Contributions 
 (AKA what were you unable to finish at the Sprint)
-Replace with the goals your team would like to continue working on next time.
+* J.J. Miller fundraising deep dive demo (next week)
