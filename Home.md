@@ -68,6 +68,7 @@ J.J. Miller          | Contributor   |                                          
 * Householding and Relationship Demo by J.J. Miller.
 * Described use cases for relationship models in NPC and built models in [LucidChart](https://lucid.app/lucidchart/f9fffb30-f6bc-4954-b4b2-09cda34f61e1/edit?invitationId=inv_a11507e5-9be7-4e7b-b6d0-551a04e2ce3e&page=Am3IaXoMpEFC#) with amplifying information in the [Google doc](https://docs.google.com/document/d/1cQtmklyXLIBiMvPNIfK_qkDqlPGyciKrVru2a8y8EXw/edit).
 * Fundraising Demo - Gift and Soft Credit - by J.J. Miller. 
+* Built [LucidChart](https://lucid.app/lucidchart/f9fffb30-f6bc-4954-b4b2-09cda34f61e1/edit?invitationId=inv_a11507e5-9be7-4e7b-b6d0-551a04e2ce3e&page=Am3IaXoMpEFC#) for Gifts/Grants and Soft Credits with amplifying information in the [Google doc](https://docs.google.com/document/d/1cQtmklyXLIBiMvPNIfK_qkDqlPGyciKrVru2a8y8EXw/edit).
 
 ## Contributors
 
