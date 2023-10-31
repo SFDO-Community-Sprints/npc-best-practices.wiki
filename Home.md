@@ -36,28 +36,28 @@ Dar Veverka          | Group Leader  | [Dar Veverka](https://github.com/kdveverk
 Vanessa Ruiz         | Contributor   |                                                    | NPC Best Practices
 Tara Cobb            | Contributor   |                                                    | NPC Best Practices
 Kathy Dunn           | Contributor   |                                                    | NPC Best Practices
-Hayley Tuller        | Contributor   |                                                    | NPC Best Practices
-Junette Tan          | Contributor   |                                                    | NPC Best Practices
-Karen Fitton         | Contributor   |                                                    | NPC Best Practices
-Cody Switzer         | Contributor   |                                                    | NPC Best Practices
+Hayley Tuller        | Contributor   | [HayleyTuller](https://github.com/hayleytuller)    | NPC Best Practices
+Junette Tan          | Contributor   | [jtan-trac](https://github.com/jtan-trac)          | NPC Best Practices
+Karen Fitton         | Contributor   | [karenfitton](https://github.com/karenfitton)      | NPC Best Practices
+Cody Switzer         | Contributor   | [cswitzer-sfdc ](https://github.com/cswitzer-sfdc) | NPC Best Practices
 Jake Roesler         | Contributor   |                                                    | NPC Best Practices
-Tracy Braun          | Contributor   |                                                    | NPC Best Practices
-Trent Whalon         | Contributor   | [TrentWhalon](https://github.com/trentwhalon)      | NPC Best Practices
+Tracy Braun          | Contributor   | [trasie](https://github.com/trasie)                | NPC Best Practices
+Trent Whalon         | Contributor   | [trentwhalon](https://github.com/trentwhalon)      | NPC Best Practices
 Julie Russell        | Contributor   |                                                    | NPC Best Practices
 Carolina Avsar       | Contributor   |                                                    | NPC Best Practices
 Jamie Van Nostrand   | Contributor   |                                                    | NPC Best Practices
 Karim Gabriel        | Contributor   |                                                    | NPC Best Practices
 Kelly Dwyer          | Contributor   |                                                    | NPC Best Practices
-Kevin Swiggum        | Contributor   |                                                    | NPC Best Practices
+Kevin Swiggum        | Contributor   | [kevinswiggum](https://github.com/kevinswiggum)    | NPC Best Practices
 Tiffany Spencer      | Contributor   |                                                    | NPC Best Practices
-Brad Struss          | Contributor   |                                                    | NPC Best Practices
-Dodi Friedenberg     | Contributor   |                                                    | NPC Best Practices
+Brad Struss          | Contributor   | [bradstruss](https://github.com/bradstruss)        | NPC Best Practices
+Dodi Friedenberg     | Contributor   | [dodifriedenberg](https://github.com/dodifriedenberg)| NPC Best Practices
 J.J. Miller          | Contributor   |                                                    | NPC Best Practices
 
 ## Future Contributions 
 (AKA what were you unable to finish at the Sprint)
 * Continue first steps 
-* JJ's Demo
+* J.J.'s Demo
 * Deciding what our First Step, first group prioritization will produce and break into working groups.
 * Decide on Monthly Cadence
 * Team Roles
@@ -78,7 +78,7 @@ Vanessa Ruiz         | Contributor   |                                          
 Tara Cobb            | Contributor   |                                                    | NPC Best Practices
 Kathy Dunn           | Contributor   |                                                    | NPC Best Practices
 Hayley Tuller        | Contributor   |                                                    | NPC Best Practices
-Junette Tan.         | Contributor   |                                                    | NPC Best Practices
+Junette Tan          | Contributor   |                                                    | NPC Best Practices
 Karen Fitton         | Contributor   |                                                    | NPC Best Practices
 Cody Switzer         | Contributor   |                                                    | NPC Best Practices
 Jake Roesler         | Contributor   |                                                    | NPC Best Practices
