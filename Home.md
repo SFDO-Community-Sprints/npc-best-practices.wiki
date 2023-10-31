@@ -41,7 +41,7 @@ Junette Tan          | Contributor   | [jtan-trac](https://github.com/jtan-trac)
 Karen Fitton         | Contributor   | [karenfitton](https://github.com/karenfitton)      | NPC Best Practices
 Cody Switzer         | Contributor   | [cswitzer-sfdc ](https://github.com/cswitzer-sfdc) | NPC Best Practices
 Jake Roesler         | Contributor   |                                                    | NPC Best Practices
-Tracy Braun          | Contributor   | [trasie](https://github.com/trasie)                | NPC Best Practices
+Tracey Braun         | Contributor   | [trasie](https://github.com/trasie)                | NPC Best Practices
 Trent Whalon         | Contributor   | [trentwhalon](https://github.com/trentwhalon)      | NPC Best Practices
 Julie Russell        | Contributor   |                                                    | NPC Best Practices
 Carolina Avsar       | Contributor   |                                                    | NPC Best Practices
@@ -83,8 +83,7 @@ Hayley Tuller        | Contributor   | [hayleytuller](https://github.com/hayleyt
 Junette Tan          | Contributor   | [jtan-trac](https://github.com/jtan-trac)          | Fundraising / PM
 Karen Fitton         | Contributor   | [karenfitton](https://github.com/karenfitton)      | 
 Cody Switzer         | Contributor   | [cswitzer-sfdc ](https://github.com/cswitzer-sfdc) | Household & Relationship
-Jake Roesler         | Contributor   |                                                    | 
-Tracy Braun          | Contributor   | [trasie](https://github.com/trasie)                | Fundraising
+Tracey Braun         | Contributor   | [trasie](https://github.com/trasie)                | Fundraising
 Trent Whalon         | Contributor   | [trentwhalon](https://github.com/trentwhalon)      | Github Scribe
 Julie Russell        | Contributor   |                                                    | Household & Relationship
 Carolina Avsar       | Contributor   |                                                    | Fundraising
