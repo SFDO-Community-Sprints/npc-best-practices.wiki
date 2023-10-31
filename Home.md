@@ -67,7 +67,7 @@ J.J. Miller          | Contributor   |                                          
 ## Project Team & Accomplishments
 * Householding and Relationship Demo by J.J. Miller.
 * Fleshed out use cases for relationship model in NPC.
-*  
+** Built use cases in LucidChart
 
 ## Contributors
 
